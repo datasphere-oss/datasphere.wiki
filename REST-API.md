@@ -27,4 +27,34 @@ post {
 } 
 </pre>
 
+### 导入源系统
+
+<pre>
+post {
+    request.url.path = "/datasphere-mdm/api/v1/meta/source-systems/import"
+    request.contentType = 'multipart/form-data'
+    request.headers['Authorization'] = token
+    request.body = multipart {
+  part 'file', xmlFile.name.toString(), 'text/xml', xmlFile
+  part 'override', 'true'
+    }
+    request.encoder 'multipart/form-data', OkHttpEncoders.&multipart
+}
+</pre>
+
+### 导入模型
+
+<pre>
+post {
+    request.url.path = "/datasphere-mdm/api/v1/meta/model/import"
+    request.contentType = 'multipart/form-data'
+    request.headers['Authorization'] = token
+    request.body = multipart {
+  part 'file', xmlFile.name.toString(), 'text/xml', xmlFile
+  part 'override', 'true'
+    }
+    request.encoder 'multipart/form-data', OkHttpEncoders.&multipart
+}
+</pre>
+
 
