@@ -1,5 +1,5 @@
 ## Data management via REST API
 
-主数据之数据管理的RESTFUL接口示例. All of them use the data model which can be imported. So, it makes sense to start with data model import.
+主数据之数据管理的RESTFUL API示例. 所有的数据模型都可以通过调用此接口来导入.
 
-The list of available API modules is available at the link: http://localhost:8081/unidata-backend/api (where localhost - your host, 8081 - your port). Example API scheme: localhost:8081/unidata-backend/api/data-quality/api-docs?url=/unidata-backend/api/data-quality/openapi.json
+RESTFUL API 列表在如下链接展示: http://localhost:8081/datasphere-mdm/api (localhost = 本地主机名称, 8081 = 端口号). API 范式如下: localhost:8081/datasphere-mdm/api/data-quality/api-docs?url=/datasphere-mdm/api/data-quality/openapi.json
